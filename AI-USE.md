@@ -36,7 +36,44 @@ This file records all use of AI tools for Milestone 1. Each team member adds the
 
 ---
 
-### Session 2 – _date_ – _member name_
+### Session 2 – 30 Nov 2026 – SRS rewrite by the team
+
+The team rewrote and shortened `M1/SRS.md` itself before the Milestone 1 deadline (commit "Update M1 SRS"). This shortened version is the one graded for Iteration 1 and the base for Milestone 2. _(Team: add here which tool, if any, was used for this rewrite.)_
+
+---
+
+# Milestone 2
+
+### Session 3 – 5 Dec 2026 – Iteration 2 SRS and prototype (Claude)
+
+**Tool / model:** Claude (claude.ai, agent mode), Claude Opus 5.5
+
+**Input given to the AI:** the Milestone 2 brief, the `Itr1` branch of this repository (the team's Iteration 1 SRS and the prototype), and the case description.
+
+**Prompts (summary):**
+1. Attached the Milestone 2 brief. The AI read the `Itr1` SRS, listed its inconsistencies, and proposed three options for the feature to remove and for F6. The team chose: **remove F5 (Staff Schedule and MediDesk sync), add F6 Reception Desk and Staff Day Lists**.
+2. "Okay do it": the AI produced the Iteration 2 files.
+
+**What the AI produced:**
+| Output | Details |
+|---|---|
+| `M2/SRS.md` | Edited from the `Itr1` SRS. [deleted] R14, R15 (F5); [new] R16–R22 (F6); [modified] R10, R11, R12; new BR-07; inconsistencies fixed; case sources, traceability table and acceptance criteria added. Every change is justified in Appendix B.2. |
+| `M2/prototype/` | Copy of the Iteration 1 prototype, updated: MediDesk view removed; reception Patient desk (R16–R19, R22), reception Day list (R20) and clinician My day list (R21) added; R10–R12 updated; traceability panel shows R01–R22 with tags. |
+| `M2/prototype/README.md` | Changes since Iteration 1, run instructions and demo script |
+
+**How the AI checked its work:**
+- A script compared every requirement in `M2/SRS.md` with the `Itr1` text. Untagged requirements are word-for-word identical, `[deleted]` ones keep their original text, and every changed one is tagged `[modified]`.
+- A headless-browser walkthrough (Playwright + Chrome) ran 41 checks covering every active requirement and the removal of F5. All passed with no JavaScript errors.
+- The checks found one data problem, which was fixed: demo "background" patients had more upcoming appointments than BR-02 allows.
+
+**Things the team must review:**
+- The choice of removed feature (F5) and its justification (MediDesk interface undecided, fixed budget).
+- The new rule BR-07 (reception books General and Nurse only, no 2-hour minimum, blocks do not apply).
+- The R22 target (60 s in 90 % of phone bookings).
+
+---
+
+### Session 4 – _date_ – _member name_
 
 **Tool / model:**
 **Prompt(s):**
