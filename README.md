@@ -1,5 +1,7 @@
 # incs508-ws26-clinicbook
 
+> 📁 **Shared Google Drive folder:** <https://drive.google.com/drive/folders/1ioTN589UjISVF4gKWqQ6yJqWnP7-qZnS?usp=sharing>
+
 **Course:** INCS508 Requirements Engineering – German International University, Winter 2026
 **Assigned case:** **ClinicBook** – Online Appointment Booking for a University Health Center
 **Milestone 1 (branch `Itr1`):** SRS + prototype
@@ -21,8 +23,6 @@
 | [`M1/SRS.md`](M1/SRS.md) | Software Requirements Specification: 5 features (F1–F5), 15 PDRE requirements (R01–R15), traceability to the case and the prototype |
 | [`M1/prototype/`](M1/prototype/) | Vibe-coded web prototype. Open `M1/prototype/index.html`; see [`M1/prototype/README.md`](M1/prototype/README.md) for the demo script |
 | [`AI-USE.md`](AI-USE.md) | Log of AI usage |
-
-**Shared Google Drive folder:** <https://drive.google.com/drive/folders/1ioTN589UjISVF4gKWqQ6yJqWnP7-qZnS?usp=sharing>
 
 ## Features at a glance
 
