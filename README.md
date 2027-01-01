@@ -1,5 +1,7 @@
 # incs508-ws26-clinicbook
 
+> 📁 **Shared Google Drive folder:** <https://drive.google.com/drive/folders/1ioTN589UjISVF4gKWqQ6yJqWnP7-qZnS?usp=sharing>
+
 **Course:** INCS508 Requirements Engineering – German International University, Winter 2026
 **Assigned case:** **ClinicBook** – Online Appointment Booking for a University Health Center
 **Milestone 1 (branch `Itr1`):** SRS + prototype
